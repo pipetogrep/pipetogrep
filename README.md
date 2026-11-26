@@ -12,4 +12,5 @@ I'm a Product Designer at EDB (fka EnterpriseDB)
 - 📺 [**better-tv**](https://github.com/pipetogrep/better-tv) — tvOS-style home screen for Android TV. No BS.
 - 🚦 [**stream-check**](https://github.com/pipetogrep/stream-check) — Probe, filter, and clean IPTV M3U playlists by resolution & frame rate.
 - 🔌 [**omaport**](https://github.com/pipetogrep/omaport) — Native Omarchy bar widget and Rust CLI for monitoring, opening, and killing locally running dev servers.
+- 🎛️ [**sony-str-dn1050-remote**](https://github.com/pipetogrep/sony-str-dn1050-remote) — Web remote for the Sony STR-DN1050 AV receiver (EQ, speaker levels, sound field, volume) via its reverse-engineered TCP control protocol.
 
